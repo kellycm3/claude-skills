@@ -48,6 +48,7 @@ EXCLUDED_TOP_LEVEL = {
     ".vibe",
     "docs",
     "audit",
+    "apps",  # standalone end-user apps (e.g. apps/volvo-connect), not skill packages
     "node_modules",
     ".github",
     ".claude",
